@@ -10,7 +10,7 @@
                     {
                         "map": "map",
                         "x": 774,
-                        "y": 420
+                        "y": 444
                     }
                 ],
                 "visibility_rules": null,
@@ -1232,7 +1232,10 @@
         "children": [
             {
                 "name": "Card 15: Royalrose",
-                "access_rules": null,
+                "access_rules": [
+                    "wallrun,spindodge",
+                    "spindodge,spindouble"
+                ],
                 "map_locations": [
                     {
                         "map": "map",
